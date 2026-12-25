@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://silotools.github.io/sitemap.xml
