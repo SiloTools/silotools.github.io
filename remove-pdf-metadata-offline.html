@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remove PDF Metadata Offline (Author, Creator &amp; Dates) — SiloPDF</title>
+  <meta name="description" content="Strip hidden PDF Author, Creator, Producer, CreationDate, ModDate, Title, Keywords, and XMP metadata 100% locally in Chrome and Edge. Zero uploads, zero cloud tracking." />
+  <link rel="canonical" href="https://silotools.github.io/remove-pdf-metadata-offline.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What hidden metadata lives inside a PDF file?",
+        "acceptedAnswer": { "@type": "Answer", "text": "PDFs often embed Author names, computer or software Creator/Producer strings, Title, Keywords, CreationDate, ModDate, and XMP XML blocks that reveal who made the document and when." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I remove PDF metadata without uploading the file?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. SiloPDF strips standard Info dictionary fields and XMP metadata directly inside your browser using local JavaScript with zero server uploads." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which browsers support SiloPDF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "SiloPDF v1.3.2 is live on Chrome Web Store and Microsoft Edge Add-ons, with Firefox and Opera currently in review." }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #F5F1E8; --ink: #111827; --muted: #4B5563; --card: #FFFFFF; --line: #D8D1C2; --accent: #059669; --dark: #0F172A; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); gap: 12px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.94rem; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; margin: 38px 0 14px; }
+    .lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 24px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 9px; font-weight: 700; font-size: 0.93rem; text-decoration: none; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-green { background: var(--accent); color: #FFF; }
+    .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; margin: 22px 0; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.93rem; }
+    th { background: #EFECE3; }
+    .box { background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 22px; margin: 24px 0; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.88rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/">SiloTools &larr; Back to Hub</a>
+      <a href="offline-pdf-compressor.html">Offline PDF Compressor</a>
+    </nav>
+    <h1>Remove Hidden PDF Metadata Offline. Before You Hit Send.</h1>
+    <p class="lead">Every exported PDF quietly carries hidden <strong>Author, Creator, Producer, CreationDate, ModDate, Title, Keywords, and XMP tags</strong>. Instead of uploading private tax forms or contracts to a random web scrubber, <strong>SiloPDF v1.3.2</strong> cleans them <strong>100% locally in your browser</strong>.</p>
+    <div class="cta-row">
+      <a class="btn btn-dark" href="https://chromewebstore.google.com/detail/pjhabajegdemdbiaaakcpplkknkdoche?utm_source=github_pages&amp;utm_medium=seo_guide&amp;utm_campaign=remove_pdf_metadata" target="_blank" rel="noopener">Install on Chrome</a>
+      <a class="btn btn-green" href="https://microsoftedge.microsoft.com/addons/detail/bcggenldhpolmmndbgbmipllpgkphkpg" target="_blank" rel="noopener">Install on Edge</a>
+      <a class="btn btn-outline" href="https://silotools.gumroad.com/l/silopdf" target="_blank" rel="noopener">Unlock Pro ($4.99 Once)</a>
+    </div>
+    <table>
+      <thead><tr><th>Metadata Field</th><th>Risk if Left Behind</th><th>SiloPDF Local Scrubber</th></tr></thead>
+      <tbody>
+        <tr><td>Author &amp; Creator</td><td>Exposes full name, macOS/Windows username, or org</td><td>Cleared locally in 1 click</td></tr>
+        <tr><td>Producer &amp; Software Tags</td><td>Reveals exact PDF tool, version, and OS fingerprint</td><td>Stripped from Info dictionary</td></tr>
+        <tr><td>CreationDate &amp; ModDate</td><td>Leaks exact draft/edit timeline down to the second</td><td>Removed cleanly</td></tr>
+        <tr><td>Title, Subject &amp; Keywords</td><td>Carries old internal filenames or client labels</td><td>Wiped before download</td></tr>
+        <tr><td>XMP Metadata Blocks</td><td>Duplicates Author/Dates in embedded XML packets</td><td>Cleared offline (zero uploads)</td></tr>
+      </tbody>
+    </table>
+    <div class="box">
+      <h2 style="margin:0 0 10px;font-size:1.25rem;">Free for everyday PDFs. One-time Pro for unlimited batch work.</h2>
+      <p style="margin:0;color:#4B5563;">The free tier strips metadata on documents up to 10 pages, plus offline merge, split, rotate, PDF &rarr; PNG/JPG/WebP, and compression. Need unlimited pages? Grab <strong>SiloPDF Pro</strong> for <strong>$4.99 once</strong> (30-day money-back guarantee) with code <code>LAUNCH20</code> for 20% off.</p>
+    </div>
+    <footer>
+      <span>&copy; 2026 SiloTools Studio</span>
+      <a href="https://silopdf.netlify.app/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>

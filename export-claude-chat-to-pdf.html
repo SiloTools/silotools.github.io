@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Export Claude Chat to PDF, Markdown, Word &amp; CSV — SiloVault</title>
+  <meta name="description" content="Save long Claude conversations to printable PDF, clean Markdown, Word, or CSV locally without cutting off messages or breaking code blocks and tables." />
+  <link rel="canonical" href="https://silotools.github.io/export-claude-chat-to-pdf.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I export a long Claude chat to PDF without losing messages?",
+        "acceptedAnswer": { "@type": "Answer", "text": "SiloVault auto-scrolls virtualized Claude conversations before capturing them, keeping every turn, code block, and table intact when exporting to printable PDF, Markdown, Word, or CSV." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my Claude conversations sent to any external server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. SiloVault v1.4.3 processes everything inside your browser using storage.local and bundled DOMPurify 3.5.2 sanitization with zero cloud uploads." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does SiloVault also work with ChatGPT and Gemini?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. One lightweight local sidebar works across Claude, ChatGPT, and Gemini with folders, bookmarks, and a prompt navigator." }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #F5F1E8; --ink: #111827; --muted: #4B5563; --card: #FFFFFF; --line: #D8D1C2; --accent: #059669; --dark: #0F172A; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); gap: 12px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.94rem; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; margin: 38px 0 14px; }
+    .lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 24px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 9px; font-weight: 700; font-size: 0.93rem; text-decoration: none; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-green { background: var(--accent); color: #FFF; }
+    .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; margin: 22px 0; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.93rem; }
+    th { background: #EFECE3; }
+    .box { background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 22px; margin: 24px 0; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.88rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/">SiloTools &larr; Back to Hub</a>
+      <a href="export-chatgpt-to-markdown.html">ChatGPT Export Guide</a>
+    </nav>
+    <h1>Export Long Claude Chats to Clean PDF, Markdown, Word &amp; CSV.</h1>
+    <p class="lead">Browser Print cuts off scrollbars and scrambles code blocks. <strong>SiloVault v1.4.3</strong> auto-scrolls your full Claude thread, sanitizes output locally with <strong>DOMPurify 3.5.2</strong>, and exports crisp printable <strong>PDF, Markdown, Word, or CSV tables</strong> in one click.</p>
+    <div class="cta-row">
+      <a class="btn btn-dark" href="https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc?utm_source=github_pages&amp;utm_medium=seo_guide&amp;utm_campaign=export_claude_pdf" target="_blank" rel="noopener">Install on Chrome</a>
+      <a class="btn btn-green" href="https://microsoftedge.microsoft.com/addons/detail/gpjmopdabldbmmmlndleflpmkgggpllk" target="_blank" rel="noopener">Install on Edge</a>
+      <a class="btn btn-outline" href="https://silotools.gumroad.com/l/vsgopo" target="_blank" rel="noopener">Unlock Pro ($4.99 Once)</a>
+    </div>
+    <table>
+      <thead><tr><th>Capability</th><th>Default Browser Print</th><th>SiloVault v1.4.3 (Local)</th></tr></thead>
+      <tbody>
+        <tr><td>Long Virtualized Threads</td><td>Cuts off off-screen turns</td><td>Auto-scroll captures every message</td></tr>
+        <tr><td>Code Blocks &amp; Tables</td><td>Broken borders &amp; overflow</td><td>Cleanly formatted &amp; preserved</td></tr>
+        <tr><td>Output Formats</td><td>Messy PDF only</td><td>Printable PDF, Markdown (.md), Word, CSV</td></tr>
+        <tr><td>Organization</td><td>Unsearchable flat history</td><td>Local folders, bookmarks &amp; prompt jump</td></tr>
+        <tr><td>Privacy &amp; Security</td><td>Browser only</td><td>100% local storage + DOMPurify 3.5.2</td></tr>
+      </tbody>
+    </table>
+    <div class="box">
+      <h2 style="margin:0 0 10px;font-size:1.25rem;">Works across Claude, ChatGPT &amp; Gemini. Zero subscriptions.</h2>
+      <p style="margin:0;color:#4B5563;">Use code <code>LAUNCH20</code> on Gumroad for 20% off <strong>SiloVault Pro ($4.99 lifetime)</strong> with a 30-day money-back guarantee. Available on Chrome and Microsoft Edge (Firefox &amp; Opera in review).</p>
+    </div>
+    <footer>
+      <span>&copy; 2026 SiloTools Studio</span>
+      <a href="https://silovault.netlify.app/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
