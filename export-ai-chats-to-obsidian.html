@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Export ChatGPT, Claude &amp; Gemini Chats to Obsidian Vault (.zip) — SiloVault</title>
+  <meta name="description" content="Export single or bulk ChatGPT, Claude, and Gemini conversations to an Obsidian-ready Vault (.zip) with YAML frontmatter, tags, local canvas images, and zero cloud uploads." />
+  <link rel="canonical" href="https://silotools.github.io/export-ai-chats-to-obsidian.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "SiloVault",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome, Microsoft Edge, Firefox",
+        "softwareVersion": "1.5.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc"
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Export ChatGPT, Claude, and Gemini Chats to an Obsidian Vault",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Install SiloVault locally",
+            "text": "Add SiloVault to Chrome, Microsoft Edge, or Firefox. It requires zero accounts and never uploads your conversations."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Save or open your AI conversation",
+            "text": "Open any ChatGPT, Claude, or Gemini thread. SiloVault auto-scrolls virtualized threads to capture every message and caches a local Markdown snapshot when saved."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Export as Markdown (.md) or Obsidian Vault (.zip)",
+            "text": "Use free Markdown export anytime, or unlock Pro ($4.99 once) for single-chat and bulk folder Obsidian Vault (.zip) export with YAML frontmatter, tags, README index, prompt library, and optional offline canvas image embedding."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #F5F1E8; --ink: #111827; --muted: #4B5563; --card: #FFFFFF; --line: #D8D1C2; --accent: #059669; --dark: #0F172A; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); gap: 12px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.94rem; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; margin: 38px 0 14px; }
+    .lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 24px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 9px; font-weight: 700; font-size: 0.93rem; text-decoration: none; }
+    .btn-dark { background: var(--dark); color: #FFF; }
+    .btn-green { background: var(--accent); color: #FFF; }
+    .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; margin: 22px 0; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.93rem; }
+    th { background: #EFECE3; }
+    .box { background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 22px; margin: 24px 0; }
+    pre { background: var(--dark); color: #E2E8F0; padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 0.88rem; line-height: 1.5; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.88rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/">SiloTools &larr; Back to Hub</a>
+      <a href="export-chatgpt-to-markdown.html">ChatGPT Markdown Guide</a>
+    </nav>
+    <h1>Export ChatGPT, Claude &amp; Gemini Chats Straight to an Obsidian Vault.</h1>
+    <p class="lead"><strong>SiloVault v1.5.0</strong> packs your folders, bookmarked highlights, cached transcripts, and prompt library into a clean, UTF-8 <strong>Obsidian Vault (<code>.zip</code>)</strong> — generated 100% locally in your browser with zero cloud uploads.</p>
+    <div class="cta-row">
+      <a class="btn btn-dark" href="https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc?utm_source=github_pages&amp;utm_medium=seo_guide&amp;utm_campaign=export_obsidian_vault" target="_blank" rel="noopener">Install on Chrome</a>
+      <a class="btn btn-green" href="https://microsoftedge.microsoft.com/addons/detail/gpjmopdabldbmmmlndleflpmkgggpllk" target="_blank" rel="noopener">Install on Edge</a>
+      <a class="btn btn-outline" href="https://addons.mozilla.org/en-US/firefox/addon/silovault/" target="_blank" rel="noopener">Install on Firefox</a>
+      <a class="btn btn-outline" href="https://silotools.gumroad.com/l/vsgopo" target="_blank" rel="noopener">Unlock Pro ($4.99 Once)</a>
+    </div>
+
+    <table>
+      <thead><tr><th>Feature</th><th>Free Tier (Forever)</th><th>Pro ($4.99 One-Time)</th></tr></thead>
+      <tbody>
+        <tr><td>Single Chat Markdown (<code>.md</code>)</td><td>Unlimited download &amp; copy</td><td>Included</td></tr>
+        <tr><td>Folders, Bookmarks &amp; Navigator</td><td>Up to 25 chats, 15 prompts, 2 custom folders</td><td>Unlimited chats, prompts &amp; folders</td></tr>
+        <tr><td>Obsidian Vault (<code>.zip</code>) Bundle</td><td>&mdash;</td><td>Single-chat &amp; bulk folder Vault export with YAML frontmatter, tags &amp; <code>README.md</code> index</td></tr>
+        <tr><td>Local Canvas Image Embedding</td><td>Strict offline CSP (images stripped)</td><td>Optional offline <code>&lt;canvas&gt;</code> capture into <code>assets/</code> &amp; PDF print view (same-origin/CORS-safe images; zero external fetches)</td></tr>
+        <tr><td>PDF / Word / Excel CSV / AI Tables</td><td>&mdash;</td><td>Included with custom message picker &amp; JSON backup</td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <h2 style="margin:0 0 10px;font-size:1.2rem;">Clean Obsidian Vault Structure</h2>
+      <pre>silovault-obsidian-vault-2027-01-02.zip
+├── README.md                  # Index with links, counts &amp; folder breakdown
+├── Coding/
+│   ├── Fix-React-State.md     # YAML frontmatter, tags, bookmarks &amp; full transcript
+│   └── assets/
+│       └── Fix-React-State-img-01.png
+├── Research/
+│   └── Paper-Summary.md
+└── _Prompts/
+    └── Prompt-Library.md      # All saved reusable prompt templates</pre>
+      <p style="margin:12px 0 0;color:#4B5563;font-size:0.93rem;">Unzip directly into your Obsidian vault folder. Zero external URLs are fetched during image capture — cross-origin tainted images are safely skipped offline so your privacy stays airtight.</p>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 SiloTools Studio &bull; Zero tracking, 100% local.</span>
+      <a href="https://github.com/SiloTools/silovault/issues" target="_blank" rel="noopener">Support / Issues</a>
+    </footer>
+  </div>
+</body>
+</html>
