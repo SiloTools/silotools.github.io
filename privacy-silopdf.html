@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SiloPDF — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for SiloPDF — 100% local offline PDF &amp; image toolkit browser extension. Zero uploads, zero tracking." />
+  <link rel="canonical" href="https://silotools.github.io/privacy-silopdf.html" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 48px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #111827;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(37, 99, 235, 0.2);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.4);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 28px; color: #f8fafc; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: #94a3b8; margin-bottom: 28px; }
+    h2 { font-size: 18px; color: #93c5fd; margin: 26px 0 10px; }
+    p, li { font-size: 15px; color: #cbd5e1; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back { display: inline-block; margin-bottom: 18px; font-size: 14px; font-weight: 600; color: #34d399; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 13px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="https://silotools.github.io/">← Back to SiloTools</a><br />
+    <span class="badge">100% Local-First &amp; Offline PDF Processing</span>
+    <h1>SiloPDF Privacy Policy</h1>
+    <p class="updated">Last updated: January 2027</p>
+
+    <h2>1. Overview</h2>
+    <p>
+      <strong>SiloPDF — 100% Local PDF &amp; Image Toolkit</strong> is a browser extension that lets you merge PDFs, convert images to PDF, split and rotate pages, strip hidden metadata, add watermarks or page numbers, and convert image formats directly inside your browser. Your files never leave your computer.
+    </p>
+
+    <h2>2. Zero Uploads &amp; Local-Only Processing</h2>
+    <ul>
+      <li><strong>No file uploads:</strong> Every PDF and image you select is processed 100% locally in your browser's memory using bundled offline libraries. No document, image, filename, or metadata is ever uploaded to any server.</li>
+      <li><strong>Minimal local storage:</strong> Only your UI preferences (selected language, dark/light theme, and optional Pro activation status) are saved locally via your browser's <code>chrome.storage.local</code> API.</li>
+      <li><strong>No tracking or analytics:</strong> SiloPDF does not use cookies, third-party analytics, advertising SDKs, or telemetry.</li>
+    </ul>
+
+    <h2>3. Optional Pro License Verification</h2>
+    <p>
+      If you choose to upgrade to <strong>SiloPDF Pro</strong> and manually enter a license key in Settings, the extension sends only the license key you entered to Gumroad's official license verification API (<code>https://api.gumroad.com/v2/licenses/verify</code>) solely to confirm validity. No files, browsing history, or personal data are transmitted.
+    </p>
+
+    <h2>4. Permissions Explained</h2>
+    <ul>
+      <li><code>storage</code>: Saves your language, theme preference, and optional Pro license status locally inside your browser.</li>
+      <li>Host permission for <code>api.gumroad.com</code>: Used exclusively when you click "Activate" to verify an optional Pro license key.</li>
+    </ul>
+
+    <h2>5. Deleting Your Data</h2>
+    <p>
+      SiloPDF does not store your processed files. You can clear saved UI preferences anytime by uninstalling the extension from your browser.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions about this privacy policy or SiloPDF, please reach out via
+      <a href="https://github.com/SiloTools/silopdf/issues" target="_blank" rel="noopener">SiloPDF Support &amp; Issues</a>.
+    </p>
+
+    <footer>&copy; 2026–2027 SiloTools Studio — SiloPDF. All rights reserved.</footer>
+  </main>
+</body>
+</html>
