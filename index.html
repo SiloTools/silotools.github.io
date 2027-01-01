@@ -30,7 +30,7 @@
         "@type": "SoftwareApplication",
         "name": "SiloPDF",
         "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Chrome, Microsoft Edge",
+        "operatingSystem": "Chrome, Microsoft Edge, Firefox",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "url": "https://chromewebstore.google.com/detail/pjhabajegdemdbiaaakcpplkknkdoche"
       },
@@ -38,7 +38,7 @@
         "@type": "SoftwareApplication",
         "name": "SiloVault",
         "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Chrome, Microsoft Edge",
+        "operatingSystem": "Chrome, Microsoft Edge, Firefox",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "url": "https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc"
       }
@@ -103,7 +103,7 @@
     <section class="hero">
       <div class="eyebrow">100% Local &bull; Zero Cloud Uploads &bull; 8 Languages</div>
       <h1>We Build Browser Tools That Actually Respect Your Time (and Privacy).</h1>
-      <p class="lead">No subscriptions. No shady data tracking. Just lightning-fast, 100% offline browser extensions built for productivity power users — available on Chrome and Microsoft Edge (Firefox &amp; Opera in review).</p>
+      <p class="lead">No subscriptions. No shady data tracking. Just lightning-fast, 100% offline browser extensions built for productivity power users — available on Chrome, Microsoft Edge, and Firefox (Opera in review).</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#tools">Browse Our Tools</a>
         <a class="btn btn-outline" href="studio.html">Hire Us (60fps Launch Clips)</a>
@@ -115,7 +115,8 @@
         <div class="tag-row">
           <span class="tag tag-live">Chrome 5.0&#9733;</span>
           <span class="tag tag-live">Edge Live</span>
-          <span class="tag">Firefox &amp; Opera: In Review</span>
+          <span class="tag tag-live">Firefox Live</span>
+          <span class="tag">Opera: In Review</span>
         </div>
         <h2>SiloPDF</h2>
         <p><strong>Your Private PDF Suite. Right Inside Your Browser.</strong> Compress, convert, merge, split, and strip metadata from sensitive PDFs without uploading a single byte.</p>
@@ -128,6 +129,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/pjhabajegdemdbiaaakcpplkknkdoche?utm_source=github_pages&amp;utm_medium=web&amp;utm_campaign=silotools_hub" target="_blank" rel="noopener">Install on Chrome</a>
           <a class="btn btn-green" href="https://microsoftedge.microsoft.com/addons/detail/bcggenldhpolmmndbgbmipllpgkphkpg" target="_blank" rel="noopener">Install on Edge</a>
+          <a class="btn btn-outline" href="https://addons.mozilla.org/en-US/firefox/addon/silopdf/" target="_blank" rel="noopener">Install on Firefox</a>
           <a class="btn btn-outline" href="https://silotools.gumroad.com/l/silopdf" target="_blank" rel="noopener">Pro ($4.99)</a>
         </div>
       </article>
@@ -136,7 +138,8 @@
         <div class="tag-row">
           <span class="tag tag-live">Chrome Live</span>
           <span class="tag tag-live">Edge Live</span>
-          <span class="tag">Firefox &amp; Opera: In Review</span>
+          <span class="tag tag-live">Firefox Live</span>
+          <span class="tag">Opera: In Review</span>
         </div>
         <h2>SiloVault</h2>
         <p><strong>Stop Losing Your Best AI Chats. Save, Organize &amp; Export Instantly.</strong> Turn messy ChatGPT, Claude, and Gemini histories into neat local folders.</p>
@@ -149,9 +152,19 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc?utm_source=github_pages&amp;utm_medium=web&amp;utm_campaign=silotools_hub" target="_blank" rel="noopener">Install on Chrome</a>
           <a class="btn btn-green" href="https://microsoftedge.microsoft.com/addons/detail/gpjmopdabldbmmmlndleflpmkgggpllk" target="_blank" rel="noopener">Install on Edge</a>
+          <a class="btn btn-outline" href="https://addons.mozilla.org/en-US/firefox/addon/silovault/" target="_blank" rel="noopener">Install on Firefox</a>
           <a class="btn btn-outline" href="https://silotools.gumroad.com/l/vsgopo" target="_blank" rel="noopener">Pro ($4.99)</a>
         </div>
       </article>
+    </section>
+
+    <section id="export-details" class="card" style="margin-top: 24px;">
+      <h2 style="font-size: 1.25rem;">How SiloVault Handles Exports Under the Hood</h2>
+      <ul>
+        <li><strong>Very long threads:</strong> Runs a 2-phase local auto-scroll collector (scrolls up first to trigger lazy-loaded history on Gemini/ChatGPT, then sweeps top-to-bottom and deduplicates virtualized turns in chronological order) before generating the export.</li>
+        <li><strong>Code blocks &amp; formatting:</strong> Preserved, not flattened to plain text. Printable PDFs render <code>&lt;pre&gt;&lt;code&gt;</code> blocks inside dark monospace boxes with line wrapping (<code>pre-wrap</code> / <code>word-break</code>) alongside tables, lists, headings, and blockquotes (clean monochrome monospace under our strict DOMPurify allowlist; Markdown exports preserve fenced language tags like <code>```python</code>).</li>
+        <li><strong>Images &amp; strict offline CSP:</strong> <code>&lt;img&gt;</code> tags are intentionally stripped by the local-only DOMPurify + CSP print sandbox (<code>default-src 'none'</code>) so exports never trigger external network requests, tracking pixels, or break on expired signed URLs.</li>
+      </ul>
     </section>
 
     <section class="trust">
