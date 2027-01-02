@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="BcPvZYqB-3dX50IM0gZOjfRTZH9hnHxk3iNE1ZmQzWs" />
   <title>SiloTools — 100% Local Browser Extensions &amp; Antigravity MCP Plugins</title>
-  <meta name="description" content="No subscriptions. No shady data tracking. Lightning-fast, 100% offline browser extensions (SiloPDF, SiloVault) and local Google Antigravity MCP plugins (SiloMask, SiloPDF for Antigravity)." />
+  <meta name="description" content="No subscriptions. No shady data tracking. Lightning-fast, 100% offline browser extensions (SiloPDF, SiloVault) and local Google Antigravity MCP plugins (SiloMask, SiloOffice, SiloPDF for Antigravity)." />
   <link rel="canonical" href="https://silotools.github.io/" />
   <meta property="og:title" content="SiloTools — Private Browser Tools &amp; Antigravity MCP Plugins" />
-  <meta property="og:description" content="SiloPDF, SiloVault, and MIT-licensed offline Antigravity MCP plugins (SiloMask &amp; SiloPDF for Antigravity). Zero cloud uploads." />
+  <meta property="og:description" content="SiloPDF, SiloVault, and MIT-licensed offline Antigravity MCP plugins (SiloMask, SiloOffice &amp; SiloPDF for Antigravity). Zero cloud uploads." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://silotools.github.io/" />
   <script type="application/ld+json">
@@ -57,6 +57,14 @@
         "operatingSystem": "Google Antigravity / Node.js",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "url": "https://github.com/SiloTools/silopdf-plugin"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SiloOffice for Antigravity",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Google Antigravity / Node.js",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://github.com/SiloTools/silooffice-plugin"
       }
     ]
   }
@@ -226,6 +234,28 @@
           <div class="actions">
             <a class="btn btn-primary" href="https://github.com/SiloTools/silopdf-plugin" target="_blank" rel="noopener">GitHub Repo</a>
             <a class="btn btn-outline" href="https://github.com/SiloTools/silopdf-plugin/releases/tag/v1.2.0" target="_blank" rel="noopener">Download v1.2.0 ZIP</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="tag-row">
+            <span class="tag tag-live">Antigravity MCP</span>
+            <span class="tag tag-live">v1.0.0 Live</span>
+            <span class="tag">MIT &middot; $0</span>
+            <span class="tag">0 npm Deps</span>
+          </div>
+          <h2>SiloOffice</h2>
+          <p><strong>Forensic Office Metadata Scrubber &amp; Extractor for Antigravity.</strong> Inspect, deeply scrub, search, diff, and PII-scan local <code>.docx</code>, <code>.xlsx</code>, and <code>.pptx</code> files with zero cloud uploads.</p>
+          <ul>
+            <li><strong>8 offline MCP tools</strong> (<code>office_inspect</code>, <code>office_scrub_metadata</code>, <code>office_extract_text</code>, <code>office_extract_tables</code>, <code>office_search</code>, <code>office_pii_scan</code>, <code>office_list_media</code>, <code>office_compare_text</code>)</li>
+            <li>Strips hidden authors, <code>TitlesOfParts</code>, <code>x15ac:absPath</code>, comments, VML notes, revisions, <code>rsids</code> &amp; JPEG/PNG EXIF</li>
+            <li>Cleans <code>[Content_Types].xml</code>, <code>.rels</code> &amp; dangling refs &mdash; no Word/Excel repair dialogs</li>
+            <li>Pure Node.js built-ins only &bull; hardened ZIP bomb &amp; ReDoS protection</li>
+          </ul>
+          <div class="cmd-box">agy plugin install https://github.com/SiloTools/silooffice-plugin</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/SiloTools/silooffice-plugin" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn btn-outline" href="https://github.com/SiloTools/silooffice-plugin/releases/tag/v1.0.0" target="_blank" rel="noopener">Download v1.0.0 ZIP</a>
           </div>
         </article>
       </div>
