@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="BcPvZYqB-3dX50IM0gZOjfRTZH9hnHxk3iNE1ZmQzWs" />
-  <title>SiloTools — 100% Local Browser Extensions That Respect Your Privacy</title>
-  <meta name="description" content="No subscriptions. No shady data tracking. Lightning-fast, 100% offline Chrome and Microsoft Edge extensions built for productivity power users." />
+  <title>SiloTools — 100% Local Browser Extensions &amp; Antigravity MCP Plugins</title>
+  <meta name="description" content="No subscriptions. No shady data tracking. Lightning-fast, 100% offline browser extensions (SiloPDF, SiloVault) and local Google Antigravity MCP plugins (SiloMask, SiloPDF for Antigravity)." />
   <link rel="canonical" href="https://silotools.github.io/" />
-  <meta property="og:title" content="SiloTools — Private Browser Tools &amp; Motion Studio" />
-  <meta property="og:description" content="SiloPDF (offline PDF suite) and SiloVault (ChatGPT, Claude &amp; Gemini organizer/exporter). Zero cloud uploads. One-time Pro." />
+  <meta property="og:title" content="SiloTools — Private Browser Tools &amp; Antigravity MCP Plugins" />
+  <meta property="og:description" content="SiloPDF, SiloVault, and MIT-licensed offline Antigravity MCP plugins (SiloMask &amp; SiloPDF for Antigravity). Zero cloud uploads." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://silotools.github.io/" />
   <script type="application/ld+json">
@@ -41,6 +41,22 @@
         "operatingSystem": "Chrome, Microsoft Edge, Firefox",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "url": "https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SiloMask for Antigravity",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Google Antigravity / Node.js",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://github.com/SiloTools/silomask-plugin"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SiloPDF for Antigravity",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Google Antigravity / Node.js",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://github.com/SiloTools/silopdf-plugin"
       }
     ]
   }
@@ -77,6 +93,10 @@
     .card li { margin-bottom: 5px; }
     .card .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 9px; padding-top: 8px; }
     .card .btn { padding: 9px 14px; font-size: 0.88rem; border-radius: 8px; }
+    .section-head { margin-top: 42px; }
+    .section-head h2 { margin: 0 0 6px; font-size: 1.55rem; letter-spacing: -0.02em; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .cmd-box { background: var(--dark); color: #E2E8F0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.8rem; padding: 10px 12px; border-radius: 8px; overflow-x: auto; white-space: nowrap; }
     .trust { margin-top: 28px; background: var(--dark); color: #F9FAFB; border-radius: 16px; padding: 24px 26px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
     .trust p { margin: 4px 0 0; color: #CBD5E1; font-size: 0.94rem; }
     .guides { margin-top: 38px; }
@@ -94,6 +114,7 @@
       <a class="brand" href="/">Silo<span>Tools</span></a>
       <div class="nav-links">
         <a href="#tools">Tools</a>
+        <a href="#antigravity">Antigravity Plugins</a>
         <a href="offline-pdf-compressor.html">Offline PDF Guide</a>
         <a href="export-chatgpt-to-markdown.html">AI Chat Export</a>
         <a href="studio.html">Motion Studio</a>
@@ -158,6 +179,58 @@
       </article>
     </section>
 
+    <section id="antigravity">
+      <div class="section-head">
+        <h2>Antigravity &amp; Local MCP Plugins</h2>
+        <p>100% offline, MIT-licensed, $0 local MCP plugins for Google Antigravity &mdash; zero API keys, zero cloud uploads.</p>
+      </div>
+      <div class="grid" style="margin-top: 20px;">
+        <article class="card">
+          <div class="tag-row">
+            <span class="tag tag-live">Antigravity MCP</span>
+            <span class="tag tag-live">v1.0.0 Live</span>
+            <span class="tag">MIT &middot; $0</span>
+            <span class="tag">0 npm Deps</span>
+          </div>
+          <h2>SiloMask</h2>
+          <p><strong>100% Offline PII &amp; Secret Masker for Antigravity.</strong> Scan, deterministically mask, and reversibly unmask logs, <code>.env</code>, CSV/TSV, JSON/JSONL, and code without exposing raw secrets to any cloud model.</p>
+          <ul>
+            <li><strong>8 offline MCP tools</strong> (<code>mask_scan_*</code>, <code>mask_text</code>, <code>mask_file</code>, <code>mask_structured_file</code>, <code>mask_unmask_file</code>, <code>mask_vault_inspect</code>)</li>
+            <li>Checksum-validated emails, IBANs, Luhn cards, Turkish TCKNs, JWTs, PEM/PGP &amp; DB URIs</li>
+            <li><code>AES-256-GCM</code> + <code>scrypt</code> (<code>N=65536</code>) local vault (<code>mode: 0o600</code>), disk-only unmask</li>
+            <li>Pure Node.js built-ins only &bull; zero network or <code>child_process</code> calls</li>
+          </ul>
+          <div class="cmd-box">agy plugin install https://github.com/SiloTools/silomask-plugin</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/SiloTools/silomask-plugin" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn btn-outline" href="https://github.com/SiloTools/silomask-plugin/releases/tag/v1.0.0" target="_blank" rel="noopener">Download v1.0.0 ZIP</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="tag-row">
+            <span class="tag tag-live">Antigravity MCP</span>
+            <span class="tag tag-live">v1.2.0 Live</span>
+            <span class="tag">MIT &middot; $0</span>
+            <span class="tag">16 Local Tools</span>
+          </div>
+          <h2>SiloPDF for Antigravity</h2>
+          <p><strong>Deep Offline PDF Processing Right Inside Antigravity.</strong> Inspect, scrub hidden metadata/EXIF, render pages, compress, protect, fill Unicode forms, and scan PDFs for PII locally.</p>
+          <ul>
+            <li><strong>16 offline MCP tools</strong> (merge, split, reorder, rotate, watermark, page numbers, search)</li>
+            <li>Deep in-place metadata, JPEG EXIF/XMP &amp; annotation scrubbing</li>
+            <li>PDFium WASM rendering, real JPEG compression &amp; QPDF AES-256 unlock/protect</li>
+            <li>Unicode <code>DejaVu Sans</code> AcroForm filling &amp; layout-aware text extraction</li>
+          </ul>
+          <div class="cmd-box">agy plugin install https://github.com/SiloTools/silopdf-plugin</div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/SiloTools/silopdf-plugin" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn btn-outline" href="https://github.com/SiloTools/silopdf-plugin/releases/tag/v1.2.0" target="_blank" rel="noopener">Download v1.2.0 ZIP</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="export-details" class="card" style="margin-top: 24px;">
       <h2 style="font-size: 1.25rem;">How SiloVault Handles Exports Under the Hood</h2>
       <ul>
@@ -210,7 +283,7 @@
     </section>
 
     <footer>
-      <div>&copy; 2026 SiloTools Studio &bull; Zero tracking, 100% local utilities.</div>
+      <div>&copy; 2027 SiloTools Studio &bull; Zero tracking, 100% local utilities.</div>
       <div>
         <a href="https://github.com/SiloTools" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.youtube.com/@SiloTools" target="_blank" rel="noopener">YouTube</a>
